@@ -1,0 +1,3094 @@
+{
+    "Audi A3 Cabriolet": {
+        "companies": [
+            "Audi"
+        ],
+        "years": [
+            2015
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Audi A4 1.8": {
+        "companies": [
+            "Audi"
+        ],
+        "years": [
+            2009
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Audi A4 2.0": {
+        "companies": [
+            "Audi"
+        ],
+        "years": [
+            2012,
+            2013,
+            2016
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Audi A6 2.0": {
+        "companies": [
+            "Audi"
+        ],
+        "years": [
+            2012
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Audi A8": {
+        "companies": [
+            "Audi"
+        ],
+        "years": [
+            2017
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Audi Q3 2.0": {
+        "companies": [
+            "Audi"
+        ],
+        "years": [
+            2013
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Audi Q5 2.0": {
+        "companies": [
+            "Audi"
+        ],
+        "years": [
+            2014
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "BMW 3 Series": {
+        "companies": [
+            "BMW"
+        ],
+        "years": [
+            2011
+        ],
+        "fuel_types": [
+            "Diesel",
+            "Petrol"
+        ]
+    },
+    "BMW 5 Series": {
+        "companies": [
+            "BMW"
+        ],
+        "years": [
+            2009,
+            2011
+        ],
+        "fuel_types": [
+            "Diesel",
+            "Petrol"
+        ]
+    },
+    "BMW 7 Series": {
+        "companies": [
+            "BMW"
+        ],
+        "years": [
+            2009
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "BMW X1": {
+        "companies": [
+            "BMW"
+        ],
+        "years": [
+            2011
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "BMW X1 sDrive20d": {
+        "companies": [
+            "BMW"
+        ],
+        "years": [
+            2012
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "BMW X1 xDrive20d": {
+        "companies": [
+            "BMW"
+        ],
+        "years": [
+            2011
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Chevrolet Beat": {
+        "companies": [
+            "Chevrolet"
+        ],
+        "years": [
+            2015
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Chevrolet Beat Diesel": {
+        "companies": [
+            "Chevrolet"
+        ],
+        "years": [
+            2011,
+            2016,
+            2017
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Chevrolet Beat LS": {
+        "companies": [
+            "Chevrolet"
+        ],
+        "years": [
+            2010,
+            2011,
+            2014,
+            2015,
+            2016
+        ],
+        "fuel_types": [
+            "Diesel",
+            "Petrol"
+        ]
+    },
+    "Chevrolet Beat LT": {
+        "companies": [
+            "Chevrolet"
+        ],
+        "years": [
+            2011,
+            2012,
+            2015
+        ],
+        "fuel_types": [
+            "Diesel",
+            "Petrol"
+        ]
+    },
+    "Chevrolet Beat PS": {
+        "companies": [
+            "Chevrolet"
+        ],
+        "years": [
+            2012
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Chevrolet Cruze LTZ": {
+        "companies": [
+            "Chevrolet"
+        ],
+        "years": [
+            2011,
+            2014
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Chevrolet Enjoy": {
+        "companies": [
+            "Chevrolet"
+        ],
+        "years": [
+            2014
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Chevrolet Enjoy 1.4": {
+        "companies": [
+            "Chevrolet"
+        ],
+        "years": [
+            2013
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Chevrolet Sail 1.2": {
+        "companies": [
+            "Chevrolet"
+        ],
+        "years": [
+            2013
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Chevrolet Sail UVA": {
+        "companies": [
+            "Chevrolet"
+        ],
+        "years": [
+            2013
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Chevrolet Spark": {
+        "companies": [
+            "Chevrolet"
+        ],
+        "years": [
+            2012
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Chevrolet Spark 1.0": {
+        "companies": [
+            "Chevrolet"
+        ],
+        "years": [
+            2011
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Chevrolet Spark LS": {
+        "companies": [
+            "Chevrolet"
+        ],
+        "years": [
+            2010
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Chevrolet Spark LT": {
+        "companies": [
+            "Chevrolet"
+        ],
+        "years": [
+            2009,
+            2010
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Chevrolet Tavera LS": {
+        "companies": [
+            "Chevrolet"
+        ],
+        "years": [
+            2005
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Chevrolet Tavera Neo": {
+        "companies": [
+            "Chevrolet"
+        ],
+        "years": [
+            2007,
+            2013
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Datsun GO T": {
+        "companies": [
+            "Datsun"
+        ],
+        "years": [
+            2016
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Datsun Go Plus": {
+        "companies": [
+            "Datsun"
+        ],
+        "years": [
+            2016
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Datsun Redi GO": {
+        "companies": [
+            "Datsun"
+        ],
+        "years": [
+            2016,
+            2017,
+            2018
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Fiat Linea Emotion": {
+        "companies": [
+            "Fiat"
+        ],
+        "years": [
+            2009
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Fiat Petra ELX": {
+        "companies": [
+            "Fiat"
+        ],
+        "years": [
+            2008
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Fiat Punto Emotion": {
+        "companies": [
+            "Fiat"
+        ],
+        "years": [
+            2012
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Force Motors Force": {
+        "companies": [
+            "Force"
+        ],
+        "years": [
+            2015
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Force Motors One": {
+        "companies": [
+            "Force"
+        ],
+        "years": [
+            2013
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Ford EcoSport": {
+        "companies": [
+            "Ford"
+        ],
+        "years": [
+            2017
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Ford EcoSport Ambiente": {
+        "companies": [
+            "Ford"
+        ],
+        "years": [
+            2016
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Ford EcoSport Titanium": {
+        "companies": [
+            "Ford"
+        ],
+        "years": [
+            2014,
+            2016
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Ford EcoSport Trend": {
+        "companies": [
+            "Ford"
+        ],
+        "years": [
+            2013,
+            2014,
+            2016,
+            2017
+        ],
+        "fuel_types": [
+            "Diesel",
+            "Petrol"
+        ]
+    },
+    "Ford Endeavor 4x4": {
+        "companies": [
+            "Ford"
+        ],
+        "years": [
+            2019
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Ford Fiesta": {
+        "companies": [
+            "Ford"
+        ],
+        "years": [
+            2011
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Ford Fiesta SXi": {
+        "companies": [
+            "Ford"
+        ],
+        "years": [
+            2009
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Ford Figo": {
+        "companies": [
+            "Ford"
+        ],
+        "years": [
+            2012
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Ford Figo Diesel": {
+        "companies": [
+            "Ford"
+        ],
+        "years": [
+            2012,
+            2014
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Ford Figo Duratorq": {
+        "companies": [
+            "Ford"
+        ],
+        "years": [
+            2012
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Ford Figo Petrol": {
+        "companies": [
+            "Ford"
+        ],
+        "years": [
+            2011
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Ford Fusion 1.4": {
+        "companies": [
+            "Ford"
+        ],
+        "years": [
+            2007
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Ford Ikon 1.3": {
+        "companies": [
+            "Ford"
+        ],
+        "years": [
+            2001,
+            2008
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Ford Ikon 1.6": {
+        "companies": [
+            "Ford"
+        ],
+        "years": [
+            2003
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Hindustan Motors Ambassador": {
+        "companies": [
+            "Hindustan"
+        ],
+        "years": [
+            2000,
+            2002
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Honda Accord": {
+        "companies": [
+            "Honda"
+        ],
+        "years": [
+            2009
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Honda Amaze": {
+        "companies": [
+            "Honda"
+        ],
+        "years": [
+            2013,
+            2014,
+            2015
+        ],
+        "fuel_types": [
+            "Diesel",
+            "Petrol"
+        ]
+    },
+    "Honda Amaze 1.2": {
+        "companies": [
+            "Honda"
+        ],
+        "years": [
+            2014
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Honda Amaze 1.5": {
+        "companies": [
+            "Honda"
+        ],
+        "years": [
+            2013,
+            2015,
+            2016
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Honda Brio": {
+        "companies": [
+            "Honda"
+        ],
+        "years": [
+            2012
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Honda Brio V": {
+        "companies": [
+            "Honda"
+        ],
+        "years": [
+            2012
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Honda Brio VX": {
+        "companies": [
+            "Honda"
+        ],
+        "years": [
+            2017
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Honda City": {
+        "companies": [
+            "Honda"
+        ],
+        "years": [
+            2000,
+            2011,
+            2012,
+            2014,
+            2015,
+            2017
+        ],
+        "fuel_types": [
+            "Diesel",
+            "Petrol"
+        ]
+    },
+    "Honda City 1.5": {
+        "companies": [
+            "Honda"
+        ],
+        "years": [
+            2005,
+            2009,
+            2010,
+            2011,
+            2014
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Honda City SV": {
+        "companies": [
+            "Honda"
+        ],
+        "years": [
+            2014,
+            2017
+        ],
+        "fuel_types": [
+            "Diesel",
+            "Petrol"
+        ]
+    },
+    "Honda City VX": {
+        "companies": [
+            "Honda"
+        ],
+        "years": [
+            2016
+        ],
+        "fuel_types": [
+            "Diesel",
+            "Petrol"
+        ]
+    },
+    "Honda City ZX": {
+        "companies": [
+            "Honda"
+        ],
+        "years": [
+            2006,
+            2008,
+            2017
+        ],
+        "fuel_types": [
+            "Diesel",
+            "Petrol"
+        ]
+    },
+    "Honda Jazz S": {
+        "companies": [
+            "Honda"
+        ],
+        "years": [
+            2009
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Honda Jazz VX": {
+        "companies": [
+            "Honda"
+        ],
+        "years": [
+            2016
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Honda Mobilio": {
+        "companies": [
+            "Honda"
+        ],
+        "years": [
+            2014
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Honda Mobilio S": {
+        "companies": [
+            "Honda"
+        ],
+        "years": [
+            2014
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Honda WR V": {
+        "companies": [
+            "Honda"
+        ],
+        "years": [
+            2009
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Hyundai Accent": {
+        "companies": [
+            "Hyundai"
+        ],
+        "years": [
+            2010
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Hyundai Accent Executive": {
+        "companies": [
+            "Hyundai"
+        ],
+        "years": [
+            2009
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Hyundai Accent GLE": {
+        "companies": [
+            "Hyundai"
+        ],
+        "years": [
+            2006
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Hyundai Accent GLX": {
+        "companies": [
+            "Hyundai"
+        ],
+        "years": [
+            2006
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Hyundai Creta": {
+        "companies": [
+            "Hyundai"
+        ],
+        "years": [
+            2016
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Hyundai Creta 1.6": {
+        "companies": [
+            "Hyundai"
+        ],
+        "years": [
+            2016,
+            2017
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Hyundai Elantra 1.8": {
+        "companies": [
+            "Hyundai"
+        ],
+        "years": [
+            2012
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Hyundai Elantra SX": {
+        "companies": [
+            "Hyundai"
+        ],
+        "years": [
+            2013
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Hyundai Elite i20": {
+        "companies": [
+            "Hyundai"
+        ],
+        "years": [
+            2011,
+            2014,
+            2015,
+            2016,
+            2017,
+            2018
+        ],
+        "fuel_types": [
+            "Diesel",
+            "Petrol"
+        ]
+    },
+    "Hyundai Eon": {
+        "companies": [
+            "Hyundai"
+        ],
+        "years": [
+            2013,
+            2014,
+            2018
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Hyundai Eon D": {
+        "companies": [
+            "Hyundai"
+        ],
+        "years": [
+            2013,
+            2016,
+            2018
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Hyundai Eon Era": {
+        "companies": [
+            "Hyundai"
+        ],
+        "years": [
+            2012,
+            2013,
+            2014,
+            2018
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Hyundai Eon Magna": {
+        "companies": [
+            "Hyundai"
+        ],
+        "years": [
+            2013,
+            2014,
+            2017
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Hyundai Eon Sportz": {
+        "companies": [
+            "Hyundai"
+        ],
+        "years": [
+            2012
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Hyundai Fluidic Verna": {
+        "companies": [
+            "Hyundai"
+        ],
+        "years": [
+            2013,
+            2015
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Hyundai Getz": {
+        "companies": [
+            "Hyundai"
+        ],
+        "years": [
+            2006
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Hyundai Getz GLE": {
+        "companies": [
+            "Hyundai"
+        ],
+        "years": [
+            2007
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Hyundai Getz Prime": {
+        "companies": [
+            "Hyundai"
+        ],
+        "years": [
+            2009
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Hyundai Grand i10": {
+        "companies": [
+            "Hyundai"
+        ],
+        "years": [
+            2014,
+            2015,
+            2016,
+            2017
+        ],
+        "fuel_types": [
+            "Diesel",
+            "Petrol"
+        ]
+    },
+    "Hyundai Santro": {
+        "companies": [
+            "Hyundai"
+        ],
+        "years": [
+            2000,
+            2002,
+            2003
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Hyundai Santro AE": {
+        "companies": [
+            "Hyundai"
+        ],
+        "years": [
+            2003,
+            2011
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Hyundai Santro Xing": {
+        "companies": [
+            "Hyundai"
+        ],
+        "years": [
+            2000,
+            2003,
+            2004,
+            2005,
+            2006,
+            2007,
+            2009,
+            2014
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Hyundai Sonata Transform": {
+        "companies": [
+            "Hyundai"
+        ],
+        "years": [
+            2017
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Hyundai Verna": {
+        "companies": [
+            "Hyundai"
+        ],
+        "years": [
+            2014
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Hyundai Verna 1.4": {
+        "companies": [
+            "Hyundai"
+        ],
+        "years": [
+            2014
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Hyundai Verna 1.6": {
+        "companies": [
+            "Hyundai"
+        ],
+        "years": [
+            2012,
+            2016,
+            2017,
+            2018,
+            2019
+        ],
+        "fuel_types": [
+            "Diesel",
+            "Petrol"
+        ]
+    },
+    "Hyundai Verna Fluidic": {
+        "companies": [
+            "Hyundai"
+        ],
+        "years": [
+            2011,
+            2012,
+            2013,
+            2015
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Hyundai Verna Transform": {
+        "companies": [
+            "Hyundai"
+        ],
+        "years": [
+            2008
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Hyundai Verna VGT": {
+        "companies": [
+            "Hyundai"
+        ],
+        "years": [
+            2010
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Hyundai Xcent Base": {
+        "companies": [
+            "Hyundai"
+        ],
+        "years": [
+            2016
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Hyundai Xcent SX": {
+        "companies": [
+            "Hyundai"
+        ],
+        "years": [
+            2015
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Hyundai i10": {
+        "companies": [
+            "Hyundai"
+        ],
+        "years": [
+            2009,
+            2012
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Hyundai i10 Era": {
+        "companies": [
+            "Hyundai"
+        ],
+        "years": [
+            2011
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Hyundai i10 Magna": {
+        "companies": [
+            "Hyundai"
+        ],
+        "years": [
+            2008,
+            2009,
+            2011,
+            2014
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Hyundai i10 Sportz": {
+        "companies": [
+            "Hyundai"
+        ],
+        "years": [
+            2010,
+            2011,
+            2012
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Hyundai i20": {
+        "companies": [
+            "Hyundai"
+        ],
+        "years": [
+            2009,
+            2014
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Hyundai i20 Active": {
+        "companies": [
+            "Hyundai"
+        ],
+        "years": [
+            2015
+        ],
+        "fuel_types": [
+            "Diesel",
+            "Petrol"
+        ]
+    },
+    "Hyundai i20 Asta": {
+        "companies": [
+            "Hyundai"
+        ],
+        "years": [
+            2009,
+            2010,
+            2012,
+            2014
+        ],
+        "fuel_types": [
+            "Diesel",
+            "Petrol"
+        ]
+    },
+    "Hyundai i20 Magna": {
+        "companies": [
+            "Hyundai"
+        ],
+        "years": [
+            2009,
+            2010,
+            2011,
+            2013
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Hyundai i20 Select": {
+        "companies": [
+            "Hyundai"
+        ],
+        "years": [
+            2011
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Hyundai i20 Sportz": {
+        "companies": [
+            "Hyundai"
+        ],
+        "years": [
+            2011,
+            2012,
+            2014
+        ],
+        "fuel_types": [
+            "Diesel",
+            "Petrol"
+        ]
+    },
+    "Jaguar XE XE": {
+        "companies": [
+            "Jaguar"
+        ],
+        "years": [
+            2016
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Jaguar XF 2.2": {
+        "companies": [
+            "Jaguar"
+        ],
+        "years": [
+            2013
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Jeep Wrangler Unlimited": {
+        "companies": [
+            "Jeep"
+        ],
+        "years": [
+            2015
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Land Rover Freelander": {
+        "companies": [
+            "Land"
+        ],
+        "years": [
+            2015
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Mahindra Bolero DI": {
+        "companies": [
+            "Mahindra"
+        ],
+        "years": [
+            2012,
+            2017
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Mahindra Bolero Power": {
+        "companies": [
+            "Mahindra"
+        ],
+        "years": [
+            2018
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Mahindra Bolero SLE": {
+        "companies": [
+            "Mahindra"
+        ],
+        "years": [
+            2013
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Mahindra Jeep CL550": {
+        "companies": [
+            "Mahindra"
+        ],
+        "years": [
+            2006,
+            2018
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Mahindra Jeep MM": {
+        "companies": [
+            "Mahindra"
+        ],
+        "years": [
+            2004,
+            2006,
+            2019
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Mahindra KUV100": {
+        "companies": [
+            "Mahindra"
+        ],
+        "years": [
+            2016,
+            2017
+        ],
+        "fuel_types": [
+            "Diesel",
+            "Petrol"
+        ]
+    },
+    "Mahindra KUV100 K8": {
+        "companies": [
+            "Mahindra"
+        ],
+        "years": [
+            2016,
+            2018,
+            2019
+        ],
+        "fuel_types": [
+            "Diesel",
+            "Petrol"
+        ]
+    },
+    "Mahindra Logan": {
+        "companies": [
+            "Mahindra"
+        ],
+        "years": [
+            2009
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Mahindra Logan Diesel": {
+        "companies": [
+            "Mahindra"
+        ],
+        "years": [
+            2009
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Mahindra Quanto C4": {
+        "companies": [
+            "Mahindra"
+        ],
+        "years": [
+            2013
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Mahindra Quanto C8": {
+        "companies": [
+            "Mahindra"
+        ],
+        "years": [
+            2013
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Mahindra Scorpio": {
+        "companies": [
+            "Mahindra"
+        ],
+        "years": [
+            2011,
+            2013,
+            2015
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Mahindra Scorpio 2.6": {
+        "companies": [
+            "Mahindra"
+        ],
+        "years": [
+            2004,
+            2007
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Mahindra Scorpio LX": {
+        "companies": [
+            "Mahindra"
+        ],
+        "years": [
+            2009
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Mahindra Scorpio S10": {
+        "companies": [
+            "Mahindra"
+        ],
+        "years": [
+            2015,
+            2016
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Mahindra Scorpio S4": {
+        "companies": [
+            "Mahindra"
+        ],
+        "years": [
+            2015
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Mahindra Scorpio SLE": {
+        "companies": [
+            "Mahindra"
+        ],
+        "years": [
+            2012,
+            2015
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Mahindra Scorpio SLX": {
+        "companies": [
+            "Mahindra"
+        ],
+        "years": [
+            2004,
+            2007,
+            2008
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Mahindra Scorpio VLX": {
+        "companies": [
+            "Mahindra"
+        ],
+        "years": [
+            2004,
+            2011,
+            2013,
+            2014
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Mahindra Scorpio Vlx": {
+        "companies": [
+            "Mahindra"
+        ],
+        "years": [
+            2013
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Mahindra Scorpio W": {
+        "companies": [
+            "Mahindra"
+        ],
+        "years": [
+            2012
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Mahindra TUV300 T4": {
+        "companies": [
+            "Mahindra"
+        ],
+        "years": [
+            2016,
+            2017
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Mahindra TUV300 T8": {
+        "companies": [
+            "Mahindra"
+        ],
+        "years": [
+            2018
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Mahindra Thar CRDe": {
+        "companies": [
+            "Mahindra"
+        ],
+        "years": [
+            2016
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Mahindra XUV500": {
+        "companies": [
+            "Mahindra"
+        ],
+        "years": [
+            2013,
+            2014,
+            2015,
+            2016
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Mahindra XUV500 W10": {
+        "companies": [
+            "Mahindra"
+        ],
+        "years": [
+            2016,
+            2018
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Mahindra XUV500 W6": {
+        "companies": [
+            "Mahindra"
+        ],
+        "years": [
+            2013
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Mahindra XUV500 W8": {
+        "companies": [
+            "Mahindra"
+        ],
+        "years": [
+            2012,
+            2013,
+            2015
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Mahindra Xylo D2": {
+        "companies": [
+            "Mahindra"
+        ],
+        "years": [
+            2009,
+            2011
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Mahindra Xylo E4": {
+        "companies": [
+            "Mahindra"
+        ],
+        "years": [
+            2012
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Mahindra Xylo E8": {
+        "companies": [
+            "Mahindra"
+        ],
+        "years": [
+            2009,
+            2010,
+            2011
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Maruti Suzuki 800": {
+        "companies": [
+            "Maruti"
+        ],
+        "years": [
+            2000,
+            2001
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Maruti Suzuki A": {
+        "companies": [
+            "Maruti"
+        ],
+        "years": [
+            2011
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Maruti Suzuki Alto": {
+        "companies": [
+            "Maruti"
+        ],
+        "years": [
+            2005,
+            2008,
+            2010,
+            2011,
+            2012,
+            2013,
+            2019
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Maruti Suzuki Alto 800": {
+        "companies": [
+            "Maruti"
+        ],
+        "years": [
+            2003,
+            2005,
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Maruti Suzuki Alto K10": {
+        "companies": [
+            "Maruti"
+        ],
+        "years": [
+            2009,
+            2011,
+            2013,
+            2014,
+            2015,
+            2016,
+            2017
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Maruti Suzuki Baleno": {
+        "companies": [
+            "Maruti"
+        ],
+        "years": [
+            2016,
+            2017,
+            2018
+        ],
+        "fuel_types": [
+            "Diesel",
+            "Petrol"
+        ]
+    },
+    "Maruti Suzuki Celerio": {
+        "companies": [
+            "Maruti"
+        ],
+        "years": [
+            2018
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Maruti Suzuki Ciaz": {
+        "companies": [
+            "Maruti"
+        ],
+        "years": [
+            2016,
+            2017
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Maruti Suzuki Dzire": {
+        "companies": [
+            "Maruti"
+        ],
+        "years": [
+            2009,
+            2012,
+            2013,
+            2014,
+            2015,
+            2016,
+            2017
+        ],
+        "fuel_types": [
+            "Diesel",
+            "Petrol"
+        ]
+    },
+    "Maruti Suzuki Eeco": {
+        "companies": [
+            "Maruti"
+        ],
+        "years": [
+            2013,
+            2015
+        ],
+        "fuel_types": [
+            "LPG",
+            "Petrol"
+        ]
+    },
+    "Maruti Suzuki Ertiga": {
+        "companies": [
+            "Maruti"
+        ],
+        "years": [
+            2012,
+            2013,
+            2014,
+            2015,
+            2016,
+            2018
+        ],
+        "fuel_types": [
+            "Diesel",
+            "Petrol"
+        ]
+    },
+    "Maruti Suzuki Esteem": {
+        "companies": [
+            "Maruti"
+        ],
+        "years": [
+            2006,
+            2007
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Maruti Suzuki Estilo": {
+        "companies": [
+            "Maruti"
+        ],
+        "years": [
+            2007,
+            2013
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Maruti Suzuki Maruti": {
+        "companies": [
+            "Maruti"
+        ],
+        "years": [
+            1995,
+            2001,
+            2003
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Maruti Suzuki Omni": {
+        "companies": [
+            "Maruti"
+        ],
+        "years": [
+            2000,
+            2001,
+            2009,
+            2012,
+            2013,
+            2014,
+            2017
+        ],
+        "fuel_types": [
+            "LPG",
+            "Petrol"
+        ]
+    },
+    "Maruti Suzuki Ritz": {
+        "companies": [
+            "Maruti"
+        ],
+        "years": [
+            2010,
+            2011,
+            2013,
+            2014
+        ],
+        "fuel_types": [
+            "Diesel",
+            "Petrol"
+        ]
+    },
+    "Maruti Suzuki S": {
+        "companies": [
+            "Maruti"
+        ],
+        "years": [
+            2016
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Maruti Suzuki SX4": {
+        "companies": [
+            "Maruti"
+        ],
+        "years": [
+            2010,
+            2012,
+            2016
+        ],
+        "fuel_types": [
+            "Diesel",
+            "Petrol"
+        ]
+    },
+    "Maruti Suzuki Stingray": {
+        "companies": [
+            "Maruti"
+        ],
+        "years": [
+            2015
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Maruti Suzuki Swift": {
+        "companies": [
+            "Maruti"
+        ],
+        "years": [
+            2006,
+            2007,
+            2008,
+            2009,
+            2010,
+            2011,
+            2012,
+            2013,
+            2014,
+            2015,
+            2017,
+            2019
+        ],
+        "fuel_types": [
+            "Diesel",
+            "Petrol"
+        ]
+    },
+    "Maruti Suzuki Swift Dzire": {
+        "companies": [
+            "Maruti"
+        ],
+        "years": [
+            2009,
+            2011,
+            2012,
+            2013,
+            2014,
+            2015,
+            2016,
+            2017
+        ],
+        "fuel_types": [
+            "Diesel",
+            "Petrol"
+        ]
+    },
+    "Maruti Suzuki Versa": {
+        "companies": [
+            "Maruti"
+        ],
+        "years": [
+            2004
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Maruti Suzuki Vitara": {
+        "companies": [
+            "Maruti"
+        ],
+        "years": [
+            2016,
+            2017
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Maruti Suzuki Wagon R": {
+        "companies": [
+            "Maruti"
+        ],
+        "years": [
+            2003,
+            2004,
+            2006,
+            2007,
+            2008,
+            2009,
+            2010,
+            2011,
+            2012,
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2018
+        ],
+        "fuel_types": [
+            "Diesel",
+            "Petrol"
+        ]
+    },
+    "Maruti Suzuki Zen": {
+        "companies": [
+            "Maruti"
+        ],
+        "years": [
+            2000,
+            2001,
+            2002,
+            2003,
+            2004,
+            2006,
+            2008,
+            2010
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Mercedes Benz A": {
+        "companies": [
+            "Mercedes"
+        ],
+        "years": [
+            2013
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Mercedes Benz B": {
+        "companies": [
+            "Mercedes"
+        ],
+        "years": [
+            2014
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Mercedes Benz C": {
+        "companies": [
+            "Mercedes"
+        ],
+        "years": [
+            2002,
+            2006,
+            2009
+        ],
+        "fuel_types": [
+            "Diesel",
+            "Petrol"
+        ]
+    },
+    "Mercedes Benz GLA": {
+        "companies": [
+            "Mercedes"
+        ],
+        "years": [
+            2015
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Mini Cooper S": {
+        "companies": [
+            "Mini"
+        ],
+        "years": [
+            2013
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Mitsubishi Lancer 1.8": {
+        "companies": [
+            "Mitsubishi"
+        ],
+        "years": [
+            2006
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Mitsubishi Pajero Sport": {
+        "companies": [
+            "Mitsubishi"
+        ],
+        "years": [
+            2015
+        ],
+        "fuel_types": [
+            "Diesel",
+            "Petrol"
+        ]
+    },
+    "Nissan Micra XL": {
+        "companies": [
+            "Nissan"
+        ],
+        "years": [
+            2017
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Nissan Micra XV": {
+        "companies": [
+            "Nissan"
+        ],
+        "years": [
+            2011
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Nissan Sunny": {
+        "companies": [
+            "Nissan"
+        ],
+        "years": [
+            2012
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Nissan Sunny XL": {
+        "companies": [
+            "Nissan"
+        ],
+        "years": [
+            2011
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Nissan Terrano XL": {
+        "companies": [
+            "Nissan"
+        ],
+        "years": [
+            2015
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Nissan X Trail": {
+        "companies": [
+            "Nissan"
+        ],
+        "years": [
+            2019
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Renault Duster": {
+        "companies": [
+            "Renault"
+        ],
+        "years": [
+            2013,
+            2014,
+            2015
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Renault Duster 110": {
+        "companies": [
+            "Renault"
+        ],
+        "years": [
+            2012,
+            2013
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Renault Duster 110PS": {
+        "companies": [
+            "Renault"
+        ],
+        "years": [
+            2012
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Renault Duster 85": {
+        "companies": [
+            "Renault"
+        ],
+        "years": [
+            2013,
+            2014,
+            2015
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Renault Duster 85PS": {
+        "companies": [
+            "Renault"
+        ],
+        "years": [
+            2013
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Renault Duster RxL": {
+        "companies": [
+            "Renault"
+        ],
+        "years": [
+            2015
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Renault Kwid": {
+        "companies": [
+            "Renault"
+        ],
+        "years": [
+            2016
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Renault Kwid 1.0": {
+        "companies": [
+            "Renault"
+        ],
+        "years": [
+            2018
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Renault Kwid RXT": {
+        "companies": [
+            "Renault"
+        ],
+        "years": [
+            2015,
+            2017,
+            2018,
+            2019
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Renault Lodgy 85": {
+        "companies": [
+            "Renault"
+        ],
+        "years": [
+            2018
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Renault Scala RxL": {
+        "companies": [
+            "Renault"
+        ],
+        "years": [
+            2014,
+            2015
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Skoda Fabia": {
+        "companies": [
+            "Skoda"
+        ],
+        "years": [
+            2009
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Skoda Fabia 1.2L": {
+        "companies": [
+            "Skoda"
+        ],
+        "years": [
+            2011
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Skoda Fabia Classic": {
+        "companies": [
+            "Skoda"
+        ],
+        "years": [
+            2010
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Skoda Laura": {
+        "companies": [
+            "Skoda"
+        ],
+        "years": [
+            2012,
+            2013
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Skoda Octavia Classic": {
+        "companies": [
+            "Skoda"
+        ],
+        "years": [
+            2006
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Skoda Rapid Elegance": {
+        "companies": [
+            "Skoda"
+        ],
+        "years": [
+            2013
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Skoda Superb 1.8": {
+        "companies": [
+            "Skoda"
+        ],
+        "years": [
+            2011
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Skoda Yeti Ambition": {
+        "companies": [
+            "Skoda"
+        ],
+        "years": [
+            2012
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Tata Aria Pleasure": {
+        "companies": [
+            "Tata"
+        ],
+        "years": [
+            2014
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Tata Bolt XM": {
+        "companies": [
+            "Tata"
+        ],
+        "years": [
+            2015
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Tata Indica": {
+        "companies": [
+            "Tata"
+        ],
+        "years": [
+            2005
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Tata Indica V2": {
+        "companies": [
+            "Tata"
+        ],
+        "years": [
+            2005,
+            2006,
+            2008,
+            2009,
+            2012
+        ],
+        "fuel_types": [
+            "Diesel",
+            "Petrol"
+        ]
+    },
+    "Tata Indica eV2": {
+        "companies": [
+            "Tata"
+        ],
+        "years": [
+            2012,
+            2015,
+            2016
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Tata Indigo CS": {
+        "companies": [
+            "Tata"
+        ],
+        "years": [
+            2009,
+            2011,
+            2015,
+            2016,
+            2017
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Tata Indigo LS": {
+        "companies": [
+            "Tata"
+        ],
+        "years": [
+            2016
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Tata Indigo LX": {
+        "companies": [
+            "Tata"
+        ],
+        "years": [
+            2016
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Tata Indigo Marina": {
+        "companies": [
+            "Tata"
+        ],
+        "years": [
+            2004
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Tata Indigo eCS": {
+        "companies": [
+            "Tata"
+        ],
+        "years": [
+            2014,
+            2016,
+            2017
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Tata Manza": {
+        "companies": [
+            "Tata"
+        ],
+        "years": [
+            2015
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Tata Manza Aqua": {
+        "companies": [
+            "Tata"
+        ],
+        "years": [
+            2014
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Tata Manza Aura": {
+        "companies": [
+            "Tata"
+        ],
+        "years": [
+            2012
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Tata Manza ELAN": {
+        "companies": [
+            "Tata"
+        ],
+        "years": [
+            2010
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Tata Nano": {
+        "companies": [
+            "Tata"
+        ],
+        "years": [
+            2013
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Tata Nano Cx": {
+        "companies": [
+            "Tata"
+        ],
+        "years": [
+            2013
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Tata Nano GenX": {
+        "companies": [
+            "Tata"
+        ],
+        "years": [
+            2010
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Tata Nano LX": {
+        "companies": [
+            "Tata"
+        ],
+        "years": [
+            2010
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Tata Nano Lx": {
+        "companies": [
+            "Tata"
+        ],
+        "years": [
+            2010
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Tata Sumo Gold": {
+        "companies": [
+            "Tata"
+        ],
+        "years": [
+            2012,
+            2013,
+            2014
+        ],
+        "fuel_types": [
+            "Diesel",
+            "Petrol"
+        ]
+    },
+    "Tata Sumo Grande": {
+        "companies": [
+            "Tata"
+        ],
+        "years": [
+            2010
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Tata Sumo Victa": {
+        "companies": [
+            "Tata"
+        ],
+        "years": [
+            2012
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Tata Tiago Revotron": {
+        "companies": [
+            "Tata"
+        ],
+        "years": [
+            2017,
+            2018
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Tata Tigor Revotron": {
+        "companies": [
+            "Tata"
+        ],
+        "years": [
+            2019
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Tata Venture EX": {
+        "companies": [
+            "Tata"
+        ],
+        "years": [
+            2013
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Tata Vista Quadrajet": {
+        "companies": [
+            "Tata"
+        ],
+        "years": [
+            2011
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Tata Zest Quadrajet": {
+        "companies": [
+            "Tata"
+        ],
+        "years": [
+            2017
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Tata Zest XE": {
+        "companies": [
+            "Tata"
+        ],
+        "years": [
+            2017,
+            2018
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Tata Zest XM": {
+        "companies": [
+            "Tata"
+        ],
+        "years": [
+            2018
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Toyota Corolla": {
+        "companies": [
+            "Toyota"
+        ],
+        "years": [
+            2006
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Toyota Corolla Altis": {
+        "companies": [
+            "Toyota"
+        ],
+        "years": [
+            2009,
+            2010,
+            2012,
+            2014,
+            2015
+        ],
+        "fuel_types": [
+            "Diesel",
+            "Petrol"
+        ]
+    },
+    "Toyota Corolla H2": {
+        "companies": [
+            "Toyota"
+        ],
+        "years": [
+            2003
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Toyota Etios": {
+        "companies": [
+            "Toyota"
+        ],
+        "years": [
+            2011
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Toyota Etios G": {
+        "companies": [
+            "Toyota"
+        ],
+        "years": [
+            2013
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Toyota Etios GD": {
+        "companies": [
+            "Toyota"
+        ],
+        "years": [
+            2013
+        ],
+        "fuel_types": [
+            "Diesel",
+            "Petrol"
+        ]
+    },
+    "Toyota Etios Liva": {
+        "companies": [
+            "Toyota"
+        ],
+        "years": [
+            2011,
+            2012,
+            2014
+        ],
+        "fuel_types": [
+            "Diesel",
+            "Petrol"
+        ]
+    },
+    "Toyota Fortuner": {
+        "companies": [
+            "Toyota"
+        ],
+        "years": [
+            2011
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Toyota Fortuner 3.0": {
+        "companies": [
+            "Toyota"
+        ],
+        "years": [
+            2010,
+            2013,
+            2015
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Toyota Innova 2.0": {
+        "companies": [
+            "Toyota"
+        ],
+        "years": [
+            2012
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Toyota Innova 2.5": {
+        "companies": [
+            "Toyota"
+        ],
+        "years": [
+            2006,
+            2011,
+            2012
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Toyota Qualis": {
+        "companies": [
+            "Toyota"
+        ],
+        "years": [
+            2003
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Volkswagen Jetta Comfortline": {
+        "companies": [
+            "Volkswagen"
+        ],
+        "years": [
+            2009
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Volkswagen Jetta Highline": {
+        "companies": [
+            "Volkswagen"
+        ],
+        "years": [
+            2014
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Volkswagen Passat Diesel": {
+        "companies": [
+            "Volkswagen"
+        ],
+        "years": [
+            2009
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Volkswagen Polo": {
+        "companies": [
+            "Volkswagen"
+        ],
+        "years": [
+            2010,
+            2013,
+            2014,
+            2015
+        ],
+        "fuel_types": [
+            "Diesel",
+            "Petrol"
+        ]
+    },
+    "Volkswagen Polo Comfortline": {
+        "companies": [
+            "Volkswagen"
+        ],
+        "years": [
+            2015
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Volkswagen Polo Highline": {
+        "companies": [
+            "Volkswagen"
+        ],
+        "years": [
+            2014
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Volkswagen Polo Highline1.2L": {
+        "companies": [
+            "Volkswagen"
+        ],
+        "years": [
+            2013,
+            2017
+        ],
+        "fuel_types": [
+            "Petrol"
+        ]
+    },
+    "Volkswagen Polo Trendline": {
+        "companies": [
+            "Volkswagen"
+        ],
+        "years": [
+            2015
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Volkswagen Vento Comfortline": {
+        "companies": [
+            "Volkswagen"
+        ],
+        "years": [
+            2011
+        ],
+        "fuel_types": [
+            "Diesel",
+            "Petrol"
+        ]
+    },
+    "Volkswagen Vento Highline": {
+        "companies": [
+            "Volkswagen"
+        ],
+        "years": [
+            2015,
+            2019
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Volkswagen Vento Konekt": {
+        "companies": [
+            "Volkswagen"
+        ],
+        "years": [
+            2011
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    },
+    "Volvo S80 Summum": {
+        "companies": [
+            "Volvo"
+        ],
+        "years": [
+            2015
+        ],
+        "fuel_types": [
+            "Diesel"
+        ]
+    }
+}

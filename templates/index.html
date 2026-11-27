@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>AutoValue - Car Price Predictor</title>
+
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+  <nav class="navbar">
+    <div class="brand">
+      <div class="brand-icon">🚘</div>
+      <span>Auto<span class="brand-highlight">Value</span></span>
+    </div>
+
+    <div class="nav-tag">AI Powered Prediction</div>
+  </nav>
+
+  <main class="main-container">
+
+    <section class="hero">
+
+      <div class="hero-badge">
+        ● SMART CAR VALUATION
+      </div>
+
+      <h1>Know Your Car's <span>Real Value.</span></h1>
+
+      <p>
+        Search your car, enter its details and get an estimated resale price.
+      </p>
+
+    </section>
+
+
+    <section class="predict-card">
+
+      <div class="card-heading">
+
+        <div>
+          <h2>Car Details</h2>
+          <p>Select your car from the suggestions</p>
+        </div>
+
+        <div class="step-label">01 / 01</div>
+
+      </div>
+
+
+      <form action="/predict" method="POST" autocomplete="off">
+
+        <div class="form-grid">
+
+          <!-- Car Model -->
+          <div class="form-group full-width">
+
+            <label for="name">Search Car Model</label>
+
+            <div class="autocomplete-wrapper">
+
+              <input type="text" id="name" name="name" placeholder="Type e.g. Hyundai..."
+                value="{{ selected_name or '' }}" required>
+
+              <div id="suggestions" class="suggestions"></div>
+
+            </div>
+
+            <small class="helper-text">
+              Start typing to see available cars
+            </small>
+
+          </div>
+
+
+          <!-- Company -->
+          <div class="form-group full-width">
+
+            <label for="company">Company</label>
+
+            <select id="company" name="company" required>
+              <option value="">Select car model first</option>
+            </select>
+
+          </div>
+
+
+          <!-- Purchase Year -->
+          <div class="form-group">
+
+            <label for="year">Year of Purchase</label>
+
+            <select id="year" name="year" required>
+              <option value="">Select car first</option>
+            </select>
+
+          </div>
+
+
+          <!-- Kilometers -->
+          <div class="form-group">
+
+            <label for="kms_driven">Kilometers Driven</label>
+
+            <input type="number" id="kms_driven" name="kms_driven" placeholder="e.g. 45000" min="0"
+              value="{{ selected_kms or '' }}" required>
+
+          </div>
+
+
+          <!-- Fuel Type -->
+          <div class="form-group full-width">
+
+            <label for="fuel_type">Fuel Type</label>
+
+            <select id="fuel_type" name="fuel_type" required>
+              <option value="">Select car first</option>
+            </select>
+
+          </div>
+
+        </div>
+
+
+        <button type="submit" class="predict-btn">
+          Predict Car Price <span>→</span>
+        </button>
+
+      </form>
+
+
+      <!-- Prediction Result -->
+      {% if prediction %}
+
+      <div class="result-box">
+
+        <div class="result-icon">₹</div>
+
+        <div>
+          <p>Estimated Resale Price</p>
+          <h2>{{ prediction }}</h2>
+          {% if prediction_note %}
+          <small class="helper-text">{{ prediction_note }}</small>
+          {% endif %}
+        </div>
+
+      </div>
+
+      {% endif %}
+
+
+      <!-- Error -->
+      {% if error %}
+
+      <div class="error-box">
+        {{ error }}
+      </div>
+
+      {% endif %}
+
+
+      <div class="card-footer">
+
+        <span>🔒 Your information is not stored</span>
+
+        <span>Powered by Log-Ridge ML Model</span>
+
+      </div>
+
+    </section>
+
+
+    <footer>
+      Built with ❤️ using Python, Flask & Machine Learning
+    </footer>
+
+  </main>
+
+
+  <script>
+
+    const carInput = document.getElementById("name");
+    const suggestionsBox = document.getElementById("suggestions");
+
+    const companySelect = document.getElementById("company");
+    const yearSelect = document.getElementById("year");
+    const fuelSelect = document.getElementById("fuel_type");
+
+    let debounceTimer;
+
+
+    // Reset dependent dropdowns
+    function resetDropdowns() {
+
+      companySelect.innerHTML =
+        '<option value="">Select car model first</option>';
+
+      yearSelect.innerHTML =
+        '<option value="">Select car first</option>';
+
+      fuelSelect.innerHTML =
+        '<option value="">Select car first</option>';
+    }
+
+
+    // Search car names
+    carInput.addEventListener("input", function () {
+
+      const query = this.value.trim();
+
+      clearTimeout(debounceTimer);
+
+      suggestionsBox.innerHTML = "";
+      resetDropdowns();
+
+      if (query.length < 1) {
+        return;
+      }
+
+      debounceTimer = setTimeout(async () => {
+
+        try {
+
+          const response = await fetch(
+            `/api/car-suggestions?q=${encodeURIComponent(query)}`
+          );
+
+          if (!response.ok) {
+            throw new Error("Suggestion request failed");
+          }
+
+          const cars = await response.json();
+
+          suggestionsBox.innerHTML = "";
+
+          if (cars.length === 0) {
+
+            suggestionsBox.innerHTML =
+              '<div class="no-result">No matching car found</div>';
+
+            return;
+          }
+
+          cars.forEach(car => {
+
+            const item = document.createElement("div");
+
+            item.className = "suggestion-item";
+            item.textContent = car;
+
+            item.addEventListener("click", () => {
+
+              carInput.value = car;
+
+              suggestionsBox.innerHTML = "";
+
+              loadCarDetails(car);
+
+            });
+
+            suggestionsBox.appendChild(item);
+
+          });
+
+        } catch (error) {
+
+          console.error("Suggestion error:", error);
+
+        }
+
+      }, 200);
+
+    });
+
+
+    // Load company, year and fuel based on selected car
+    async function loadCarDetails(
+      carName,
+      preferredCompany = "",
+      preferredYear = "",
+      preferredFuel = ""
+    ) {
+
+      resetDropdowns();
+
+      try {
+
+        const response = await fetch(
+          `/api/car-details?name=${encodeURIComponent(carName)}`
+        );
+
+        if (!response.ok) {
+          throw new Error("Car details request failed");
+        }
+
+        const data = await response.json();
+
+
+        // Company options
+        companySelect.innerHTML =
+          '<option value="">Select company</option>';
+
+        data.companies.forEach(company => {
+
+          const option = document.createElement("option");
+
+          option.value = company;
+          option.textContent = company;
+
+          if (company === preferredCompany) {
+            option.selected = true;
+          }
+
+          companySelect.appendChild(option);
+
+        });
+
+
+        // Year options
+        yearSelect.innerHTML =
+          '<option value="">Select year</option>';
+
+        data.years.forEach(year => {
+
+          const option = document.createElement("option");
+
+          option.value = year;
+          option.textContent = year;
+
+          if (String(year) === String(preferredYear)) {
+            option.selected = true;
+          }
+
+          yearSelect.appendChild(option);
+
+        });
+
+
+        // Fuel options
+        fuelSelect.innerHTML =
+          '<option value="">Select fuel type</option>';
+
+        data.fuel_types.forEach(fuel => {
+
+          const option = document.createElement("option");
+
+          option.value = fuel;
+          option.textContent = fuel;
+
+          if (fuel === preferredFuel) {
+            option.selected = true;
+          }
+
+          fuelSelect.appendChild(option);
+
+        });
+
+      } catch (error) {
+
+        console.error("Car details error:", error);
+
+      }
+
+    }
+
+
+    // Close suggestions when clicking outside
+    document.addEventListener("click", function (event) {
+
+      if (!event.target.closest(".autocomplete-wrapper")) {
+        suggestionsBox.innerHTML = "";
+      }
+
+    });
+
+
+    // Restore selections after prediction
+    const initialCar = {{ (selected_name or '') | tojson }};
+    const initialCompany = {{ (selected_company or '') | tojson }};
+    const initialYear = {{ (selected_year or '') | tojson }};
+    const initialFuel = {{ (selected_fuel or '') | tojson }};
+
+    if (initialCar) {
+
+      loadCarDetails(
+        initialCar,
+        initialCompany,
+        initialYear,
+        initialFuel
+      );
+
+    }
+
+  </script>
+
+</body>
+
+</html>
